@@ -9,6 +9,10 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+# env files
+.env
+.env.local
+.env.*.local
 
 # testing
 /coverage
